@@ -1,0 +1,13 @@
+App(
+    appid="classic_games",
+    name="Classic Games 25",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="classic_games_app",
+    requires=["gui", "storage", "notification"],
+    stack_size=8 * 1024,
+    sources=["src/*.c"],
+    fap_category="Games",
+    fap_version="1.0",
+    fap_icon="icon.png",
+    fap_description="25 klasycznych gier w jednej aplikacji",
+)
